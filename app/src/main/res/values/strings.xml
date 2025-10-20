@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">calculadora</string>
+    <string name="Número1">1</string>
+    <string name="Número2">2</string>
+    <string name="Número3">3</string>
+    <string name="Número4">4</string>
+    <string name="Número5">5</string>
+    <string name="Número6">6</string>
+    <string name="Número7">7</string>
+    <string name="Número8">8</string>
+    <string name="Número9">9</string>
+    <string name="Sumar">+</string>
+    <string name="Multiplicar">*</string>
+    <string name="Restar">-</string>
+    <string name="Dividir">/</string>
+    <string name="Resultado">=</string>
+    <string name="Coma">.</string>
+    <string name="Limpiar">CLEAR</string>
+    <string name="Calculadora">Calculator</string>
+    <string name="Número0">0</string>
+</resources>
